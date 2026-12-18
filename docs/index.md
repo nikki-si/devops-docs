@@ -7,4 +7,4 @@
 - [Эксплуатация](runbook.md)
 - [Журнал инцидентов](incidents.md)
 
-[Учебная ошибка](nonexistent-page.md)
+[Эксплуатация](runbook.md)
