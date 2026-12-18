@@ -8,5 +8,3 @@
 - [Журнал инцидентов](incidents.md)
 
 [Эксплуатация](runbook.md)
-
-[Учебная ошибка](missing-page.md)
