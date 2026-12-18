@@ -3,6 +3,7 @@
 
 def format_status(version: str, deployed: bool) -> str:
     """Return the version followed by its publication state."""
+    details = "test-required-check"
     state = "deployed" if deployed else "draft"
     return f"{version}: {state}"
 
